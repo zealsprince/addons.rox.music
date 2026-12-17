@@ -1,0 +1,60 @@
+{
+  "head": "d7849eb6c36602e9eb7acaa01218bc3a78559672",
+  "pr": 1,
+  "versions": [
+    {
+      "asset": "zealsprince-aero.roxr",
+      "bytes": 788339,
+      "id": "zealsprince-aero",
+      "kind": "renderer",
+      "sha256": "df804fef013a4bc303e24eeef0a9e04a7bd4ca10f889c576783d8276887ac2f3",
+      "source": "github:zealsprince/roxx-aero",
+      "tag": "v1.0.0"
+    },
+    {
+      "asset": "zealsprince-ember.roxr",
+      "bytes": 8352388,
+      "id": "zealsprince-ember",
+      "kind": "renderer",
+      "sha256": "080ba36e99cadeb11b6af833c35eab2b58cc5de18d2798acac7bb3036f3f7ffb",
+      "source": "github:zealsprince/roxr-ember",
+      "tag": "v1.0.0"
+    },
+    {
+      "asset": "zealsprince-three-bubbles.roxr",
+      "bytes": 599006,
+      "id": "zealsprince-three-bubbles",
+      "kind": "renderer",
+      "sha256": "cd5d385fbf167f11b17a05d585d277e60caee27f53d49344cc3141c13f4bcd96",
+      "source": "github:zealsprince/roxr-three",
+      "tag": "v1.0.0"
+    },
+    {
+      "asset": "zealsprince-three-field.roxr",
+      "bytes": 807410,
+      "id": "zealsprince-three-field",
+      "kind": "renderer",
+      "sha256": "5338c191e216aefcb2055a71ac726bc9dffab79cbd532ab7c2a35b703ce739ee",
+      "source": "github:zealsprince/roxr-three",
+      "tag": "v1.0.0"
+    },
+    {
+      "asset": "zealsprince-three-hello.roxr",
+      "bytes": 612051,
+      "id": "zealsprince-three-hello",
+      "kind": "renderer",
+      "sha256": "6b7c80d2766158ef4fda25a7efdcc78008416a576aafd0ebc814fc8eed82f60a",
+      "source": "github:zealsprince/roxr-three",
+      "tag": "v1.0.0"
+    },
+    {
+      "asset": "zealsprince-aero.roxw",
+      "bytes": 3444978,
+      "id": "zealsprince-aero",
+      "kind": "workspace",
+      "sha256": "4b4ac091dcac460ebe8935a3c81b64b0324c1007f090a3fa17b387d7572d7823",
+      "source": "github:zealsprince/roxx-aero",
+      "tag": "v1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "ok": true,
+  "file": "zealsprince-ember.roxr",
+  "format": "roxr",
+  "bytes": 8352388,
+  "sha256": "080ba36e99cadeb11b6af833c35eab2b58cc5de18d2798acac7bb3036f3f7ffb",
+  "unpacked_bytes": 22844387,
+  "entries": 8,
+  "kind": "renderer",
+  "id": "zealsprince-ember",
+  "name": "Ember",
+  "author": "zealsprince",
+  "version": "1.0.0",
+  "license": "MIT OR Apache-2.0",
+  "website": "",
+  "description": "Jets of glowing gas out of a dark sphere, a spectrum around it, simulated and drawn on the GPU and coloured from the playing track's cover. Each jet follows its own part of the music's spectrum, kicks flare the bass jets and the kit's hats and snares flare the high ones.",
+  "previews": [
+    {
+      "file": "previews/jets.webp",
+      "caption": "Jets out of a hole, the spectrum round it",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 39872
+    },
+    {
+      "file": "previews/fission.webp",
+      "caption": "Fission: a flight through clusters of glowing particles that burst on the beat",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 54092
+    },
+    {
+      "file": "previews/circuit.webp",
+      "caption": "Circuit: a dim scaffold lit again where its band sounds",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 25460
+    },
+    {
+      "file": "previews/ink-light.webp",
+      "caption": "Ink blooming on a light theme",
+      "theme": "light",
+      "format": "webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 10858
+    }
+  ],
+  "previews_skipped": [],
+  "requires": [],
+  "api": 1,
+  "entry": {
+    "native": {
+      "linux-x86_64": "bin/linux-x86_64/roxr-ember",
+      "macos-aarch64": "bin/macos-aarch64/roxr-ember",
+      "windows-x86_64": "bin/windows-x86_64/roxr-ember.exe"
+    }
+  },
+  "here": {
+    "runs": true
+  },
+  "programs": [],
+  "sandbox": "sandboxed",
+  "sandboxed": true,
+  "grants": [
+    "music-signals",
+    "pointer",
+    "wanted-signals",
+    "palette",
+    "cover",
+    "spectrum"
+  ],
+  "asks": [],
+  "folders": [],
+  "network": "none",
+  "picked_folders": [],
+  "card": {
+    "title": "Switch on \"Ember\"?",
+    "kind": "Renderer",
+    "byline": "by zealsprince, version 1.0.0",
+    "purpose": "Draws in a Renderer panel, a render target on a canvas, or the backdrop.",
+    "changed": [],
+    "description": "Jets of glowing gas out of a dark sphere, a spectrum around it, simulated and drawn on the GPU and coloured from the playing track's cover. Each jet follows its own part of the music's spectrum, kicks flare the bass jets and the kit's hats and snares flare the high ones.",
+    "previews": [
+      "previews/jets.webp",
+      "previews/fission.webp",
+      "previews/circuit.webp",
+      "previews/ink-light.webp"
+    ],
+    "runs": {
+      "tone": "calm",
+      "lines": [
+        "Sandboxed: it can't read your files or use the network.",
+        "It can use the graphics card and a cache folder of its own."
+      ],
+      "asks": null,
+      "gaps": null
+    },
+    "sections": [
+      {
+        "heading": "It will have access to",
+        "rows": [
+          {
+            "text": "The music's signals and playing position",
+            "note": null,
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "Your pointer, while it's over its picture: moves, clicks and scrolls",
+            "note": null,
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "Signals it asks rox to make from the music",
+            "note": "Measures like the bass, the level or a kick. rox offers to add the ones you don't have and adds nothing until you say so.",
+            "detail": {
+              "summary": "5 signals",
+              "lines": [
+                "Bass (Band 30-120 Hz)",
+                "Mids (Band 250 Hz-2.0 kHz)",
+                "Highs (Band 2.0-8.0 kHz)",
+                "Level (Level)",
+                "Kick (Onset 30-120 Hz)"
+              ]
+            },
+            "sends": null
+          },
+          {
+            "text": "The colours of your theme",
+            "note": "They follow the cover while song theming is on.",
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "The playing track's cover art",
+            "note": null,
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "The music's spectrum and the playing track's tempo",
+            "note": "How loud each frequency is, never the sound itself. The tempo comes from the track's tags or rox's own analysis.",
+            "detail": null,
+            "sends": null
+          }
+        ]
+      }
+    ]
+  },
+  "card_text": "Switch on \"Ember\"?\nRenderer\nby zealsprince, version 1.0.0\nDraws in a Renderer panel, a render target on a canvas, or the backdrop.\n\nThe author's description\n> Jets of glowing gas out of a dark sphere, a spectrum around it, simulated and drawn on the GPU and coloured from the playing track's cover. Each jet follows its own part of the music's spectrum, kicks flare the bass jets and the kit's hats and snares flare the high ones.\n\n[previews/jets.webp] Jets out of a hole, the spectrum round it\n[previews/fission.webp] Fission: a flight through clusters of glowing particles that burst on the beat\n[previews/circuit.webp] Circuit: a dim scaffold lit again where its band sounds\n[previews/ink-light.webp] Ink blooming on a light theme\n\nSandboxed: it can't read your files or use the network.\nIt can use the graphics card and a cache folder of its own.\n\nIt will have access to\n- The music's signals and playing position\n- Your pointer, while it's over its picture: moves, clicks and scrolls\n- Signals it asks rox to make from the music\n  Measures like the bass, the level or a kick. rox offers to add the ones you don't have and adds nothing until you say so.\n  5 signals: Bass (Band 30-120 Hz), Mids (Band 250 Hz-2.0 kHz), Highs (Band 2.0-8.0 kHz), Level (Level), Kick (Onset 30-120 Hz)\n- The colours of your theme\n  They follow the cover while song theming is on.\n- The playing track's cover art\n- The music's spectrum and the playing track's tempo\n  How loud each frequency is, never the sound itself. The tempo comes from the track's tags or rox's own analysis.",
+  "update": false,
+  "languages": [],
+  "strings": [
+    {
+      "at": "settings.mode.title",
+      "plain": "Scene",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.auto",
+      "plain": "Auto",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.jets",
+      "plain": "Jets",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.row",
+      "plain": "Row",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.vortex",
+      "plain": "Vortex",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.rings",
+      "plain": "Rings",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.head",
+      "plain": "Head",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.ribbons",
+      "plain": "Ribbons",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.circuit",
+      "plain": "Circuit",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.fission",
+      "plain": "Fission",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.tendrils",
+      "plain": "Tendrils",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.storm",
+      "plain": "Storm",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.reef",
+      "plain": "Reef",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.swarm",
+      "plain": "Swarm",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.mandala",
+      "plain": "Mandala",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.ink",
+      "plain": "Ink",
+      "translations": {}
+    },
+    {
+      "at": "settings.colours.title",
+      "plain": "Colours",
+      "translations": {}
+    },
+    {
+      "at": "settings.colours.choices.cover",
+      "plain": "Cover",
+      "translations": {}
+    },
+    {
+      "at": "settings.colours.choices.palette",
+      "plain": "Theme",
+      "translations": {}
+    },
+    {
+      "at": "settings.colours.choices.own",
+      "plain": "Ember's Own",
+      "translations": {}
+    },
+    {
+      "at": "settings.colour_range.title",
+      "plain": "Colour Range",
+      "translations": {}
+    },
+    {
+      "at": "settings.colour_range.choices.faithful",
+      "plain": "Faithful",
+      "translations": {}
+    },
+    {
+      "at": "settings.colour_range.choices.wide",
+      "plain": "Wide",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.title",
+      "plain": "Calm to Wild",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.choices.music",
+      "plain": "Follow Music",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.choices.calm",
+      "plain": "Calm",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.choices.even",
+      "plain": "Even",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.choices.wild",
+      "plain": "Wild",
+      "translations": {}
+    },
+    {
+      "at": "settings.music_clock.title",
+      "plain": "Time Follows Music",
+      "translations": {}
+    },
+    {
+      "at": "settings.trail_length.title",
+      "plain": "Trail Length",
+      "translations": {}
+    },
+    {
+      "at": "settings.pulse.title",
+      "plain": "Beat Pulse",
+      "translations": {}
+    },
+    {
+      "at": "settings.sparks.title",
+      "plain": "Sparks",
+      "translations": {}
+    },
+    {
+      "at": "settings.trail_colour.title",
+      "plain": "Trail Colour",
+      "translations": {}
+    },
+    {
+      "at": "settings.trail_colour.choices.note",
+      "plain": "By Note",
+      "translations": {}
+    },
+    {
+      "at": "settings.trail_colour.choices.band",
+      "plain": "By Band",
+      "translations": {}
+    },
+    {
+      "at": "settings.emitter_drift.title",
+      "plain": "Emitter Drift",
+      "translations": {}
+    },
+    {
+      "at": "settings.camera_drift.title",
+      "plain": "Camera Drift",
+      "translations": {}
+    },
+    {
+      "at": "settings.camera_follows.title",
+      "plain": "Camera Follows Music",
+      "translations": {}
+    },
+    {
+      "at": "settings.depth_of_field.title",
+      "plain": "Depth of Field",
+      "translations": {}
+    },
+    {
+      "at": "settings.depth_of_field.choices.off",
+      "plain": "Off",
+      "translations": {}
+    },
+    {
+      "at": "settings.depth_of_field.choices.soft",
+      "plain": "Soft",
+      "translations": {}
+    },
+    {
+      "at": "settings.depth_of_field.choices.strong",
+      "plain": "Strong",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.title",
+      "plain": "Detail",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.choices.auto",
+      "plain": "Auto",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.choices.high",
+      "plain": "High",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.choices.medium",
+      "plain": "Medium",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.choices.low",
+      "plain": "Low",
+      "translations": {}
+    },
+    {
+      "at": "settings.ground.title",
+      "plain": "Ground",
+      "translations": {}
+    },
+    {
+      "at": "settings.ground.choices.theme",
+      "plain": "Follow Theme",
+      "translations": {}
+    },
+    {
+      "at": "settings.ground.choices.dark",
+      "plain": "Always Dark",
+      "translations": {}
+    }
+  ]
+}

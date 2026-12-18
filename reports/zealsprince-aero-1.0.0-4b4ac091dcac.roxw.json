@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "file": "zealsprince-aero.roxw",
+  "format": "roxw",
+  "bytes": 3444978,
+  "sha256": "4b4ac091dcac460ebe8935a3c81b64b0324c1007f090a3fa17b387d7572d7823",
+  "unpacked_bytes": 4176018,
+  "entries": 48,
+  "kind": "workspace",
+  "id": null,
+  "name": "Aero",
+  "author": "zealsprince",
+  "version": "1.0.0",
+  "license": "MIT OR Apache-2.0",
+  "website": "",
+  "description": "A sunny sky-blue morning drawn on one canvas: glass panels over clouds and green hills, gel buttons that light up under the pointer, bubbles drifting up past the glass, an aurora that breathes with the mids and a sun that flares on the beat. The tilted glass screen shows the Aero renderer. Dark mode turns it to night.",
+  "previews": [
+    {
+      "file": "previews/day.png",
+      "caption": "A sunny morning over the hills, with the renderer in the glass screen",
+      "theme": "light",
+      "format": "png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 910290
+    },
+    {
+      "file": "previews/night.png",
+      "caption": "At night the sky turns to stars and the aurora comes up",
+      "theme": "dark",
+      "format": "png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 872964
+    },
+    {
+      "file": "previews/day-tall.png",
+      "caption": "In a tall window the deck goes across the top",
+      "theme": "light",
+      "format": "png",
+      "width": 960,
+      "height": 1080,
+      "bytes": 566734
+    },
+    {
+      "file": "previews/night-tall.png",
+      "caption": "The tall arrangement by night",
+      "theme": "dark",
+      "format": "png",
+      "width": 960,
+      "height": 1080,
+      "bytes": 534018
+    }
+  ],
+  "previews_skipped": [],
+  "requires": [
+    "renderer/zealsprince-aero"
+  ],
+  "shaders": [
+    {
+      "label": "Aero Rays",
+      "fingerprint": "0b099059cacc15085ea7986231b5f2c4cde539dc87de79edf51a1db718433185",
+      "lines": 30
+    },
+    {
+      "label": "Aero Shimmer",
+      "fingerprint": "ed48c9b4d22f791b3da77842b6dab2c55fd07ea5e91617103c4c64309c00376f",
+      "lines": 29
+    }
+  ],
+  "wears_shaders": true,
+  "assets": 43
+}

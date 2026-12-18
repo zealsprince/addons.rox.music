@@ -1,0 +1,264 @@
+{
+  "ok": true,
+  "file": "zealsprince-aero.roxr",
+  "format": "roxr",
+  "bytes": 788339,
+  "sha256": "df804fef013a4bc303e24eeef0a9e04a7bd4ca10f889c576783d8276887ac2f3",
+  "unpacked_bytes": 3336106,
+  "entries": 7,
+  "kind": "renderer",
+  "id": "zealsprince-aero",
+  "name": "Aero",
+  "author": "zealsprince",
+  "version": "1.0.0",
+  "license": "MIT OR Apache-2.0",
+  "website": "",
+  "description": "Soap bubbles and glass orbs drifting over a bright lake, under an aurora that is the music's spectrum. Made for the Aero look, and at night it turns to moonlight. Drawn with Three.js under Deno, which has to be on PATH.",
+  "previews": [
+    {
+      "file": "previews/night.webp",
+      "caption": "Night: moonlight on the lake, and the aurora drawing the spectrum",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 49120
+    },
+    {
+      "file": "previews/day.webp",
+      "caption": "Day: soap bubbles and glass orbs drifting over the lake",
+      "theme": "light",
+      "format": "webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 33100
+    },
+    {
+      "file": "previews/ring.webp",
+      "caption": "A click on the water sends a ring out, lit like the beat's",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 46460
+    },
+    {
+      "file": "previews/tall.webp",
+      "caption": "In a tall panel the horizon drops and the sky opens up",
+      "theme": "light",
+      "format": "webp",
+      "width": 720,
+      "height": 1080,
+      "bytes": 23140
+    },
+    {
+      "file": "previews/light.webp",
+      "caption": "Following rox's light theme",
+      "theme": "light",
+      "format": "webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 34552
+    }
+  ],
+  "previews_skipped": [],
+  "requires": [],
+  "api": 1,
+  "entry": {
+    "script": {
+      "path": "rox-three.js",
+      "interpreter": "deno",
+      "args": [
+        "run",
+        "--cached-only",
+        "--no-remote",
+        "--no-npm",
+        "--no-config",
+        "--no-lock",
+        "--no-prompt",
+        "--deny-net",
+        "--allow-ffi",
+        "--allow-read=.",
+        "--allow-env=ROX_RENDER_API,ROX_FRAMES_WIDTH,ROX_FRAMES_HEIGHT,ROX_FRAMES_FD,ROX_COVER_FD,ROX_SPECTRUM_FD",
+        "--v8-flags=--expose-gc"
+      ]
+    }
+  },
+  "here": {
+    "runs": false,
+    "why": "interpreter deno not found"
+  },
+  "programs": [
+    "deno"
+  ],
+  "sandbox": "sandboxed",
+  "sandboxed": true,
+  "grants": [
+    "music-signals",
+    "pointer",
+    "wanted-signals",
+    "palette",
+    "spectrum"
+  ],
+  "asks": [],
+  "folders": [],
+  "network": "none",
+  "picked_folders": [],
+  "card": {
+    "title": "Switch on \"Aero\"?",
+    "kind": "Renderer",
+    "byline": "by zealsprince, version 1.0.0",
+    "purpose": "Draws in a Renderer panel, a render target on a canvas, or the backdrop.",
+    "changed": [],
+    "description": "Soap bubbles and glass orbs drifting over a bright lake, under an aurora that is the music's spectrum. Made for the Aero look, and at night it turns to moonlight. Drawn with Three.js under Deno, which has to be on PATH.",
+    "previews": [
+      "previews/night.webp",
+      "previews/day.webp",
+      "previews/ring.webp",
+      "previews/tall.webp",
+      "previews/light.webp"
+    ],
+    "runs": {
+      "tone": "calm",
+      "lines": [
+        "Sandboxed: it can't read your files or use the network.",
+        "It can use the graphics card and a cache folder of its own."
+      ],
+      "asks": null,
+      "gaps": null
+    },
+    "sections": [
+      {
+        "heading": "It will have access to",
+        "rows": [
+          {
+            "text": "The music's signals and playing position",
+            "note": null,
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "Your pointer, while it's over its picture: moves, clicks and scrolls",
+            "note": null,
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "Signals it asks rox to make from the music",
+            "note": "Measures like the bass, the level or a kick. rox offers to add the ones you don't have and adds nothing until you say so.",
+            "detail": {
+              "summary": "5 signals",
+              "lines": [
+                "Bass (Band 30-120 Hz)",
+                "Mids (Band 250 Hz-2.0 kHz)",
+                "Highs (Band 2.0-8.0 kHz)",
+                "Level (Level)",
+                "Kick (Beat 30-120 Hz)"
+              ]
+            },
+            "sends": null
+          },
+          {
+            "text": "The colours of your theme",
+            "note": "They follow the cover while song theming is on.",
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "The music's spectrum and the playing track's tempo",
+            "note": "How loud each frequency is, never the sound itself. The tempo comes from the track's tags or rox's own analysis.",
+            "detail": null,
+            "sends": null
+          }
+        ]
+      },
+      {
+        "heading": "Programs it uses",
+        "rows": [
+          {
+            "text": "Starts it as",
+            "note": "deno run --cached-only --no-remote --no-npm --no-config --no-lock --no-prompt --deny-net --allow-ffi --allow-read=. --allow-env=ROX_RENDER_API,ROX_FRAMES_WIDTH,ROX_FRAMES_HEIGHT,ROX_FRAMES_FD,ROX_COVER_FD,ROX_SPECTRUM_FD --v8-flags=--expose-gc rox-three.js",
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "Not on this computer's PATH",
+            "note": "deno",
+            "detail": null,
+            "sends": null
+          }
+        ]
+      }
+    ]
+  },
+  "card_text": "Switch on \"Aero\"?\nRenderer\nby zealsprince, version 1.0.0\nDraws in a Renderer panel, a render target on a canvas, or the backdrop.\n\nThe author's description\n> Soap bubbles and glass orbs drifting over a bright lake, under an aurora that is the music's spectrum. Made for the Aero look, and at night it turns to moonlight. Drawn with Three.js under Deno, which has to be on PATH.\n\n[previews/night.webp] Night: moonlight on the lake, and the aurora drawing the spectrum\n[previews/day.webp] Day: soap bubbles and glass orbs drifting over the lake\n[previews/ring.webp] A click on the water sends a ring out, lit like the beat's\n[previews/tall.webp] In a tall panel the horizon drops and the sky opens up\n[previews/light.webp] Following rox's light theme\n\nSandboxed: it can't read your files or use the network.\nIt can use the graphics card and a cache folder of its own.\n\nIt will have access to\n- The music's signals and playing position\n- Your pointer, while it's over its picture: moves, clicks and scrolls\n- Signals it asks rox to make from the music\n  Measures like the bass, the level or a kick. rox offers to add the ones you don't have and adds nothing until you say so.\n  5 signals: Bass (Band 30-120 Hz), Mids (Band 250 Hz-2.0 kHz), Highs (Band 2.0-8.0 kHz), Level (Level), Kick (Beat 30-120 Hz)\n- The colours of your theme\n  They follow the cover while song theming is on.\n- The music's spectrum and the playing track's tempo\n  How loud each frequency is, never the sound itself. The tempo comes from the track's tags or rox's own analysis.\nPrograms it uses\n- Starts it as\n  deno run --cached-only --no-remote --no-npm --no-config --no-lock --no-prompt --deny-net --allow-ffi --allow-read=. --allow-env=ROX_RENDER_API,ROX_FRAMES_WIDTH,ROX_FRAMES_HEIGHT,ROX_FRAMES_FD,ROX_COVER_FD,ROX_SPECTRUM_FD --v8-flags=--expose-gc rox-three.js\n- Not on this computer's PATH\n  deno",
+  "update": false,
+  "languages": [],
+  "strings": [
+    {
+      "at": "settings.time.title",
+      "plain": "Time of Day",
+      "translations": {}
+    },
+    {
+      "at": "settings.time.choices.theme",
+      "plain": "Follow the Theme",
+      "translations": {}
+    },
+    {
+      "at": "settings.time.choices.day",
+      "plain": "Day",
+      "translations": {}
+    },
+    {
+      "at": "settings.time.choices.night",
+      "plain": "Night",
+      "translations": {}
+    },
+    {
+      "at": "settings.bubbles.title",
+      "plain": "Bubbles",
+      "translations": {}
+    },
+    {
+      "at": "settings.bubbles.choices.few",
+      "plain": "Few",
+      "translations": {}
+    },
+    {
+      "at": "settings.bubbles.choices.some",
+      "plain": "Some",
+      "translations": {}
+    },
+    {
+      "at": "settings.bubbles.choices.many",
+      "plain": "Many",
+      "translations": {}
+    },
+    {
+      "at": "settings.lively.title",
+      "plain": "Calm to Lively",
+      "translations": {}
+    },
+    {
+      "at": "settings.aurora.title",
+      "plain": "Aurora",
+      "translations": {}
+    },
+    {
+      "at": "settings.aurora.choices.always",
+      "plain": "Always",
+      "translations": {}
+    },
+    {
+      "at": "settings.aurora.choices.night",
+      "plain": "At Night",
+      "translations": {}
+    },
+    {
+      "at": "settings.aurora.choices.off",
+      "plain": "Off",
+      "translations": {}
+    }
+  ]
+}

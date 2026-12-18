@@ -1,3 +1,65 @@
 {
-  "packages": {}
+  "packages": {
+    "renderer/zealsprince-aero": {
+      "allow_unconfined": false,
+      "kind": "renderer",
+      "source": "github:zealsprince/roxx-aero",
+      "versions": [
+        {
+          "asset": "zealsprince-aero.roxr",
+          "bytes": 788339,
+          "file": "zealsprince-aero-1.0.0-df804fef013a.roxr",
+          "min_rox": "2.0.0",
+          "published": "2026-12-18T04:41:41Z",
+          "sha256": "df804fef013a4bc303e24eeef0a9e04a7bd4ca10f889c576783d8276887ac2f3",
+          "tag": "v1.0.0",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    "renderer/zealsprince-ember": {
+      "allow_unconfined": false,
+      "kind": "renderer",
+      "source": "github:zealsprince/roxr-ember",
+      "versions": [
+        {
+          "asset": "zealsprince-ember.roxr",
+          "bytes": 8878173,
+          "file": "zealsprince-ember-1.0.1-bc460634f437.roxr",
+          "min_rox": "2.0.0",
+          "published": "2026-12-18T04:41:41Z",
+          "sha256": "bc460634f437eb8e551022a9c04222ae5788c559d07a658af1e465d3688c7a35",
+          "tag": "v1.0.1",
+          "version": "1.0.1"
+        },
+        {
+          "asset": "zealsprince-ember.roxr",
+          "bytes": 8352388,
+          "file": "zealsprince-ember-1.0.0-080ba36e99ca.roxr",
+          "min_rox": "2.0.0",
+          "published": "2026-12-18T04:41:41Z",
+          "sha256": "080ba36e99cadeb11b6af833c35eab2b58cc5de18d2798acac7bb3036f3f7ffb",
+          "tag": "v1.0.0",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    "workspace/zealsprince-aero": {
+      "allow_unconfined": false,
+      "kind": "workspace",
+      "source": "github:zealsprince/roxx-aero",
+      "versions": [
+        {
+          "asset": "zealsprince-aero.roxw",
+          "bytes": 3444978,
+          "file": "zealsprince-aero-1.0.0-4b4ac091dcac.roxw",
+          "min_rox": "2.0.0",
+          "published": "2026-12-18T04:41:41Z",
+          "sha256": "4b4ac091dcac460ebe8935a3c81b64b0324c1007f090a3fa17b387d7572d7823",
+          "tag": "v1.0.0",
+          "version": "1.0.0"
+        }
+      ]
+    }
+  }
 }

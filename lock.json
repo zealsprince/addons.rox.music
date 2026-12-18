@@ -24,6 +24,16 @@
       "versions": [
         {
           "asset": "zealsprince-ember.roxr",
+          "bytes": 8877629,
+          "file": "zealsprince-ember-1.0.2-5dfa5b40760d.roxr",
+          "min_rox": "2.0.0",
+          "published": "2026-12-18T22:56:20Z",
+          "sha256": "5dfa5b40760dad97a7c90e09cb425f2bf29f619c4974455d2bff92dcd16551ea",
+          "tag": "v1.0.2",
+          "version": "1.0.2"
+        },
+        {
+          "asset": "zealsprince-ember.roxr",
           "bytes": 8878173,
           "file": "zealsprince-ember-1.0.1-bc460634f437.roxr",
           "min_rox": "2.0.0",

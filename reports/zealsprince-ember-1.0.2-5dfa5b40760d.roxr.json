@@ -1,0 +1,438 @@
+{
+  "ok": true,
+  "file": "zealsprince-ember.roxr",
+  "format": "roxr",
+  "bytes": 8877629,
+  "sha256": "5dfa5b40760dad97a7c90e09cb425f2bf29f619c4974455d2bff92dcd16551ea",
+  "unpacked_bytes": 23394658,
+  "entries": 10,
+  "kind": "renderer",
+  "id": "zealsprince-ember",
+  "name": "Ember",
+  "author": "zealsprince",
+  "version": "1.0.2",
+  "license": "MIT OR Apache-2.0",
+  "website": "",
+  "description": "Ember simulates glowing gas on the GPU, moves it with the playing track's spectrum and beat, and colours it from the cover. Fourteen scenes, from jets out of a dark sphere and a ringed sphere to a storm, a reef, a mandala and ink in water. Auto moves between them as the music changes.",
+  "previews": [
+    {
+      "file": "previews/rings.webp",
+      "caption": "Rings: gas wound round a glowing sphere",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1920,
+      "height": 1050,
+      "bytes": 107582
+    },
+    {
+      "file": "previews/jets.webp",
+      "caption": "Jets of glowing gas out of a dark sphere",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1920,
+      "height": 1050,
+      "bytes": 157354
+    },
+    {
+      "file": "previews/reef.webp",
+      "caption": "Reef: strands swaying under shafts of light",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1920,
+      "height": 1050,
+      "bytes": 34586
+    },
+    {
+      "file": "previews/ink-light.webp",
+      "caption": "Ink blooming on a light theme",
+      "theme": "light",
+      "format": "webp",
+      "width": 1920,
+      "height": 1050,
+      "bytes": 102412
+    },
+    {
+      "file": "previews/storm.webp",
+      "caption": "Storm: lightning through cloud and rain",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1920,
+      "height": 1050,
+      "bytes": 17626
+    },
+    {
+      "file": "previews/mandala.webp",
+      "caption": "Mandala: petals of particles turning round a centre",
+      "theme": "dark",
+      "format": "webp",
+      "width": 1920,
+      "height": 1050,
+      "bytes": 215986
+    }
+  ],
+  "previews_skipped": [],
+  "requires": [],
+  "api": 1,
+  "entry": {
+    "native": {
+      "linux-x86_64": "bin/linux-x86_64/roxr-ember",
+      "macos-aarch64": "bin/macos-aarch64/roxr-ember",
+      "windows-x86_64": "bin/windows-x86_64/roxr-ember.exe"
+    }
+  },
+  "here": {
+    "runs": true
+  },
+  "programs": [],
+  "sandbox": "sandboxed",
+  "sandboxed": true,
+  "grants": [
+    "music-signals",
+    "pointer",
+    "wanted-signals",
+    "palette",
+    "cover",
+    "spectrum"
+  ],
+  "asks": [],
+  "folders": [],
+  "network": "none",
+  "picked_folders": [],
+  "card": {
+    "title": "Switch on \"Ember\"?",
+    "kind": "Renderer",
+    "byline": "by zealsprince, version 1.0.2",
+    "purpose": "Draws in a Renderer panel, a render target on a canvas, or the backdrop.",
+    "changed": [
+      {
+        "mark": null,
+        "text": "Its manifest changed, though not in anything it asks for: its description, version or another detail."
+      }
+    ],
+    "description": "Ember simulates glowing gas on the GPU, moves it with the playing track's spectrum and beat, and colours it from the cover. Fourteen scenes, from jets out of a dark sphere and a ringed sphere to a storm, a reef, a mandala and ink in water. Auto moves between them as the music changes.",
+    "previews": [
+      "previews/rings.webp",
+      "previews/jets.webp",
+      "previews/reef.webp",
+      "previews/ink-light.webp",
+      "previews/storm.webp",
+      "previews/mandala.webp"
+    ],
+    "runs": {
+      "tone": "calm",
+      "lines": [
+        "Sandboxed: it can't read your files or use the network.",
+        "It can use the graphics card and a cache folder of its own."
+      ],
+      "asks": null,
+      "gaps": null
+    },
+    "sections": [
+      {
+        "heading": "It will have access to",
+        "rows": [
+          {
+            "text": "The music's signals and playing position",
+            "note": null,
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "Your pointer, while it's over its picture: moves, clicks and scrolls",
+            "note": null,
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "Signals it asks rox to make from the music",
+            "note": "Measures like the bass, the level or a kick. rox offers to add the ones you don't have and adds nothing until you say so.",
+            "detail": {
+              "summary": "5 signals",
+              "lines": [
+                "Bass (Band 30-120 Hz)",
+                "Mids (Band 250 Hz-2.0 kHz)",
+                "Highs (Band 2.0-8.0 kHz)",
+                "Level (Level)",
+                "Kick (Onset 30-120 Hz)"
+              ]
+            },
+            "sends": null
+          },
+          {
+            "text": "The colours of your theme",
+            "note": "They follow the cover while song theming is on.",
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "The playing track's cover art",
+            "note": null,
+            "detail": null,
+            "sends": null
+          },
+          {
+            "text": "The music's spectrum and the playing track's tempo",
+            "note": "How loud each frequency is, never the sound itself. The tempo comes from the track's tags or rox's own analysis.",
+            "detail": null,
+            "sends": null
+          }
+        ]
+      }
+    ]
+  },
+  "card_text": "Switch on \"Ember\"?\nRenderer\nby zealsprince, version 1.0.2\nDraws in a Renderer panel, a render target on a canvas, or the backdrop.\n\nChanged since you last switched it on\n- Its manifest changed, though not in anything it asks for: its description, version or another detail.\n\nThe author's description\n> Ember simulates glowing gas on the GPU, moves it with the playing track's spectrum and beat, and colours it from the cover. Fourteen scenes, from jets out of a dark sphere and a ringed sphere to a storm, a reef, a mandala and ink in water. Auto moves between them as the music changes.\n\n[previews/rings.webp] Rings: gas wound round a glowing sphere\n[previews/jets.webp] Jets of glowing gas out of a dark sphere\n[previews/reef.webp] Reef: strands swaying under shafts of light\n[previews/ink-light.webp] Ink blooming on a light theme\n[previews/storm.webp] Storm: lightning through cloud and rain\n[previews/mandala.webp] Mandala: petals of particles turning round a centre\n\nSandboxed: it can't read your files or use the network.\nIt can use the graphics card and a cache folder of its own.\n\nIt will have access to\n- The music's signals and playing position\n- Your pointer, while it's over its picture: moves, clicks and scrolls\n- Signals it asks rox to make from the music\n  Measures like the bass, the level or a kick. rox offers to add the ones you don't have and adds nothing until you say so.\n  5 signals: Bass (Band 30-120 Hz), Mids (Band 250 Hz-2.0 kHz), Highs (Band 2.0-8.0 kHz), Level (Level), Kick (Onset 30-120 Hz)\n- The colours of your theme\n  They follow the cover while song theming is on.\n- The playing track's cover art\n- The music's spectrum and the playing track's tempo\n  How loud each frequency is, never the sound itself. The tempo comes from the track's tags or rox's own analysis.",
+  "update": true,
+  "languages": [],
+  "strings": [
+    {
+      "at": "settings.mode.title",
+      "plain": "Scene",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.auto",
+      "plain": "Auto",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.jets",
+      "plain": "Jets",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.row",
+      "plain": "Row",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.vortex",
+      "plain": "Vortex",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.rings",
+      "plain": "Rings",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.head",
+      "plain": "Head",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.ribbons",
+      "plain": "Ribbons",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.circuit",
+      "plain": "Circuit",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.fission",
+      "plain": "Fission",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.tendrils",
+      "plain": "Tendrils",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.storm",
+      "plain": "Storm",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.reef",
+      "plain": "Reef",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.swarm",
+      "plain": "Swarm",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.mandala",
+      "plain": "Mandala",
+      "translations": {}
+    },
+    {
+      "at": "settings.mode.choices.ink",
+      "plain": "Ink",
+      "translations": {}
+    },
+    {
+      "at": "settings.colours.title",
+      "plain": "Colours",
+      "translations": {}
+    },
+    {
+      "at": "settings.colours.choices.cover",
+      "plain": "Cover",
+      "translations": {}
+    },
+    {
+      "at": "settings.colours.choices.palette",
+      "plain": "Theme",
+      "translations": {}
+    },
+    {
+      "at": "settings.colours.choices.own",
+      "plain": "Ember's Own",
+      "translations": {}
+    },
+    {
+      "at": "settings.colour_range.title",
+      "plain": "Colour Range",
+      "translations": {}
+    },
+    {
+      "at": "settings.colour_range.choices.faithful",
+      "plain": "Faithful",
+      "translations": {}
+    },
+    {
+      "at": "settings.colour_range.choices.wide",
+      "plain": "Wide",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.title",
+      "plain": "Calm to Wild",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.choices.music",
+      "plain": "Follow Music",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.choices.calm",
+      "plain": "Calm",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.choices.even",
+      "plain": "Even",
+      "translations": {}
+    },
+    {
+      "at": "settings.wild.choices.wild",
+      "plain": "Wild",
+      "translations": {}
+    },
+    {
+      "at": "settings.music_clock.title",
+      "plain": "Time Follows Music",
+      "translations": {}
+    },
+    {
+      "at": "settings.trail_length.title",
+      "plain": "Trail Length",
+      "translations": {}
+    },
+    {
+      "at": "settings.pulse.title",
+      "plain": "Beat Pulse",
+      "translations": {}
+    },
+    {
+      "at": "settings.sparks.title",
+      "plain": "Sparks",
+      "translations": {}
+    },
+    {
+      "at": "settings.trail_colour.title",
+      "plain": "Trail Colour",
+      "translations": {}
+    },
+    {
+      "at": "settings.trail_colour.choices.note",
+      "plain": "By Note",
+      "translations": {}
+    },
+    {
+      "at": "settings.trail_colour.choices.band",
+      "plain": "By Band",
+      "translations": {}
+    },
+    {
+      "at": "settings.emitter_drift.title",
+      "plain": "Emitter Drift",
+      "translations": {}
+    },
+    {
+      "at": "settings.camera_drift.title",
+      "plain": "Camera Drift",
+      "translations": {}
+    },
+    {
+      "at": "settings.camera_follows.title",
+      "plain": "Camera Follows Music",
+      "translations": {}
+    },
+    {
+      "at": "settings.depth_of_field.title",
+      "plain": "Depth of Field",
+      "translations": {}
+    },
+    {
+      "at": "settings.depth_of_field.choices.off",
+      "plain": "Off",
+      "translations": {}
+    },
+    {
+      "at": "settings.depth_of_field.choices.soft",
+      "plain": "Soft",
+      "translations": {}
+    },
+    {
+      "at": "settings.depth_of_field.choices.strong",
+      "plain": "Strong",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.title",
+      "plain": "Detail",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.choices.auto",
+      "plain": "Auto",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.choices.high",
+      "plain": "High",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.choices.medium",
+      "plain": "Medium",
+      "translations": {}
+    },
+    {
+      "at": "settings.detail.choices.low",
+      "plain": "Low",
+      "translations": {}
+    },
+    {
+      "at": "settings.ground.title",
+      "plain": "Ground",
+      "translations": {}
+    },
+    {
+      "at": "settings.ground.choices.theme",
+      "plain": "Follow Theme",
+      "translations": {}
+    },
+    {
+      "at": "settings.ground.choices.dark",
+      "plain": "Always Dark",
+      "translations": {}
+    }
+  ]
+}

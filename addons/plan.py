@@ -268,11 +268,6 @@ def check_version(context, entry, version, previous_file, say):
 
     if not report.get("ok"):
         why = report.get("refused") or ""
-        if why.startswith("no build for "):
-            why += (
-                f"; rox loads only the native build for the platform it runs on, and the check here "
-                f"runs on {native.here()}, so a native package needs a {native.here()} build to be listed"
-            )
         say(f"{label}: rox refuses it: {why}")
         return None
 

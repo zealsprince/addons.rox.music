@@ -1401,14 +1401,16 @@ class Build(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("set platforms to the ones you tried it on", err)
 
-    def test_a_native_package_without_a_build_for_the_check_is_refused_plainly(self):
+    def test_a_native_package_without_a_build_for_the_check_is_listed(self):
         addons = Addons(self)
         addons.package("mac", renderer_manifest(fid("mac"), {"native": {"macos-aarch64": "bin/m"}}),
                           {"bin/m": macho(0x0100000C)})
 
-        code, err = addons.run("check")
-        self.assertEqual(code, 1)
-        self.assertIn(f"a native package needs a {native.here()} build to be listed", err)
+        code, err = addons.run("publish")
+        self.assertEqual(code, 0, err)
+        self.assertNotIn("loaded by this check", addons.review)
+        self.assertEqual(addons.run("site")[0], 0)
+        self.assertEqual(addons.index()["packages"][0]["platforms"], ["macos-aarch64"])
 
     def test_a_native_build_under_another_platforms_name_is_refused(self):
         addons = Addons(self)

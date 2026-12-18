@@ -16,10 +16,10 @@
     }
   },
   "rox": {
-    "version": "2.0.0",
-    "url": "https://github.com/zealsprince/addons.rox.music/releases/download/rox-4d57fa5fb74d/rox-2.0.0-linux-x86_64.tar.gz",
-    "sha256": "37e3222af76afacd8ad54673c184cf6cd03467c5ee8277bf785dd5ef6990e638",
-    "binary": "rox-2.0.0-linux-x86_64/rox"
+    "version": "2.0.0-rc.1",
+    "url": "https://github.com/zealsprince/rox/releases/download/v2.0.0-rc.1/rox-2.0.0-rc.1-linux-x86_64.tar.gz",
+    "sha256": "54061953f67215c38aa90ef25b4f2a35e07e41de505dc55c1afdf1b12a8b4d19",
+    "binary": "rox-2.0.0-rc.1-linux-x86_64/rox"
   },
   "policy": {
     "require_author": true,

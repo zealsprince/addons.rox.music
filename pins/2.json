@@ -1,0 +1,15 @@
+{
+  "head": "e2621d5d14107daba0364d46e4c078c36738700f",
+  "pr": 2,
+  "versions": [
+    {
+      "asset": "zealsprince-ember.roxr",
+      "bytes": 8877629,
+      "id": "zealsprince-ember",
+      "kind": "renderer",
+      "sha256": "5dfa5b40760dad97a7c90e09cb425f2bf29f619c4974455d2bff92dcd16551ea",
+      "source": "github:zealsprince/roxr-ember",
+      "tag": "v1.0.2"
+    }
+  ]
+}

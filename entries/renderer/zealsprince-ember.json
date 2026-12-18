@@ -3,9 +3,10 @@
   "id": "zealsprince-ember",
   "kind": "renderer",
   "name": "Ember",
-  "summary": "Glowing gas simulated on the GPU, moving with the music and coloured from the playing track's cover, in fourteen scenes.",
+  "summary": "Pyroclastic horizons for your music.",
   "source": "github:zealsprince/roxr-ember",
   "versions": [
+    { "tag": "v1.0.2", "asset": "zealsprince-ember.roxr" },
     { "tag": "v1.0.1", "asset": "zealsprince-ember.roxr" },
     { "tag": "v1.0.0", "asset": "zealsprince-ember.roxr" }
   ]

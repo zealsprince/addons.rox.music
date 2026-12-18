@@ -3,7 +3,7 @@
   "id": "zealsprince-aero",
   "kind": "renderer",
   "name": "Aero",
-  "summary": "The picture in the Aero look's glass screen: sky, hills, bubbles and an aurora, drawn with Three.js and moving with the music.",
+  "summary": "Frutiger's memory.",
   "tags": ["three", "sky", "bubbles"],
   "source": "github:zealsprince/roxx-aero",
   "platforms": ["linux-x86_64", "macos-aarch64", "windows-x86_64"],

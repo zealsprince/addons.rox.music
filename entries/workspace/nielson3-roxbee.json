@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "nielson3-roxbee",
+  "kind": "workspace",
+  "name": "RoxBee",
+  "summary": "MusicBee-like layout for rox",
+  "source": "github:Nielson3/my-rox-addons",
+  "versions": [
+    {
+      "tag": "v1.0.0",
+      "asset": "RoxBee_v1.roxw"
+    }
+  ]
+}
